@@ -16,18 +16,19 @@
     />
     <meta name="author" content="Mahmoud Elhadad" />
     <meta name="robots" content="index, follow" />
-    <link rel="canonical" href="https://mahmoud-elhadad.github.io/MyPortfolio/" />
+    <link rel="canonical" href="https://mahmoud-elhadad.github.io/MyProfile/" />
     <meta name="color-scheme" content="dark light" />
     <meta name="theme-color" content="#0b1016" />
 
     <!-- Open Graph (Facebook, LinkedIn, Slack, WhatsApp previews) -->
     <meta property="og:type" content="website" />
-    <meta property="og:url" content="https://mahmoud-elhadad.github.io/MyPortfolio/" />
-    <meta property="og:image" content="https://mahmoud-elhadad.github.io/MyPortfolio/assets/og-image.png" />
+    <meta property="og:url" content="https://mahmoud-elhadad.github.io/MyProfile/" />
+    <meta property="og:image" content="https://mahmoud-elhadad.github.io/MyProfile/assets/og-image.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="Mahmoud Elhadad, Backend Developer (PHP / Laravel)" />
     <meta property="og:site_name" content="Mahmoud Elhadad — Portfolio" />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:title" content="Mahmoud Elhadad — Backend Developer (PHP / Laravel)" />
     <meta
       property="og:description"
@@ -35,7 +36,7 @@
     />
 <!-- Twitter card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://mahmoud-elhadad.github.io/MyPortfolio/assets/og-image.png" />
+    <meta name="twitter:image" content="https://mahmoud-elhadad.github.io/MyProfile/assets/og-image.png" />
     <meta name="twitter:title" content="Mahmoud Elhadad — Backend Developer (PHP / Laravel)" />
     <meta
       name="twitter:description"
@@ -71,6 +72,26 @@
 
     <script src="js/data.js" defer></script>
     <script src="js/main.js" defer></script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mahmoud Elhadad",
+        "jobTitle": "Junior Backend Developer",
+        "url": "https://mahmoud-elhadad.github.io/MyProfile/",
+        "email": "mahmoudelhadad314@gmail.com",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Zagazig",
+          "addressCountry": "EG"
+        },
+        "sameAs": [
+          "https://github.com/Mahmoud-Elhadad",
+          "https://www.linkedin.com/in/mahmoud-elhadad-05937a376"
+        ],
+        "knowsAbout": ["PHP", "Laravel", "MySQL", "REST APIs", "E-commerce"]
+      }
+    </script>
   </head>
 
   <body>
@@ -178,12 +199,7 @@
 
             </div>
 
-          <!-- ===================== YOUR PHOTO + CODE CARD =====================
-               Photo slot: set profile.photo in js/data.js to a file you put in
-               assets/ (e.g. assets/me.jpg). Until you do, this frame stays an
-               honest empty placeholder — no stock photo, no invented portrait.
-               The button under the frame previews an image on THIS device only;
-               nothing is uploaded, sent or stored on any server. -->
+          <!-- ===================== PHOTO + CODE CARD ===================== -->
           <div class="hero-aside">
             <figure class="portrait" id="portrait" data-photo-state="empty">
               <div class="portrait__frame">
@@ -209,24 +225,7 @@
               </div>
 
               <figcaption class="portrait__caption">
-                <p class="portrait__hint" id="portrait-hint">
-                  Set <code>profile.photo</code> in <code>js/data.js</code> to something like
-                  <code>assets/me.jpg</code>, then put the file in the <code>assets/</code> folder.
-                  Details in <code>assets/README.md</code>.
-                </p>
-
-                <p class="portrait__tools">
-                  <label class="portrait__pick" for="portrait-file">
-                    Preview a photo from this device
-                    <input class="visually-hidden" type="file" id="portrait-file" accept="image/*" />
-                  </label>
-                  <button type="button" class="link-button" id="portrait-clear" hidden>Remove preview</button>
-                </p>
-
-                <p class="portrait__note">
-                  This button does not upload anything. GitHub Pages serves static files, so the
-                  preview is kept in this browser only and visitors see just the file you commit.
-                </p>
+                <p class="portrait__hint" id="portrait-hint"></p>
 
                 <p class="portrait__status" id="portrait-status" role="status" aria-live="polite"></p>
               </figcaption>
@@ -368,7 +367,7 @@
                 <span class="resume-file__icon" aria-hidden="true">PDF</span>
                 <span>
                   <strong>Mahmoud_Elhadad_CV.pdf</strong>
-                  <span class="resume-file__meta">1 page · 23 KB</span>
+                  <span class="resume-file__meta">1 page · 45 KB</span>
                 </span>
               </p>
               <ul class="resume-points">

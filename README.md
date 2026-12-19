@@ -3,11 +3,9 @@
 A single-page developer portfolio built with **HTML5, CSS3 and vanilla JavaScript only**.
 No framework, no package manager, no build step — it is deployed as-is.
 
-> **Everything between `[square brackets]` is a placeholder.**
-> No name, email, biography, skill, project, metric or social account in this
-> repository is real. Replace them before you publish. The page itself also
-> says so, in a small note under the hero, so you cannot accidentally ship
-> invented content.
+> This portfolio contains Mahmoud Elhadad's verified CV details, profile links,
+> project descriptions and education/training information. Update
+> `js/data.js` as each project, role or certification changes.
 
 ---
 
@@ -22,8 +20,8 @@ No framework, no package manager, no build step — it is deployed as-is.
 │   ├── data.js         # ← ALL of your content lives here
 │   └── main.js         # rendering, filters, dialog, theme, menu, form
 ├── assets/
-│   ├── favicon.svg     # placeholder icon
-│   ├── me.jpg          # ← your photo goes here (not included: add it yourself)
+│   ├── favicon.svg     # portfolio favicon
+│   ├── me.jpg          # published portrait
 │   └── README.md       # image sizes, formats, alt text
 └── README.md
 ```
@@ -74,10 +72,9 @@ profile: {
 `name`, `roleShort` and the availability line are written into the header, hero,
 footer and `<title>`-adjacent places automatically.
 
-**`profile.timeline` starts empty on purpose.** Work history, education and
-certifications are not invented for you. Fill it in and the "Experience,
-education & certifications" block in the About section appears by itself; leave
-it empty and the block stays hidden. Each entry:
+`profile.timeline` contains the education and certification entries shown in
+the About section. Update it whenever a qualification, period or description
+changes. Each entry:
 
 ```js
 {
@@ -139,8 +136,9 @@ categories, or add your own. Each item optionally carries a `level`
 
 ### 2.6 Projects (`projects`)
 
-Three **sample placeholders** are included so the layout is visible. Replace or
-delete them — nothing about them is real (no client, no user count, no repository).
+The project list is maintained in `js/data.js`. Keep descriptions, metrics and
+repository links accurate as projects evolve, and remove any project that is no
+longer part of the portfolio.
 
 ```js
 {

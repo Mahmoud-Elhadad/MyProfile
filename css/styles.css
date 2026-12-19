@@ -822,6 +822,9 @@ section[tabindex="-1"]:focus-visible { outline: none; }
 /* Show the photo exactly as-is (no cropping): the frame takes the image's own ratio */
 .portrait[data-photo-state="published"] .portrait__frame,
 .portrait[data-photo-state="preview"] .portrait__frame { aspect-ratio: auto; min-height: 0; }
+.portrait[data-photo-state="published"] .portrait__caption {
+  display: none;
+}
 .portrait[data-photo-state="published"] .portrait__img,
 .portrait[data-photo-state="preview"] .portrait__img { height: auto; display: block; object-fit: contain; cursor: pointer; }
 
