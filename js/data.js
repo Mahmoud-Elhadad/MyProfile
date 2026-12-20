@@ -122,7 +122,7 @@ window.PORTFOLIO = {
       ],
       results: 'Homepage queries cut from 16 to 6, and loaded models from 65 to 5.',
       highlights: ['Queries 16 → 6', 'Loaded models 65 → 5', '11 custom tables'],
-      links: { demo: '', repo: 'https://github.com/Mahmoud-Elhadad/Laravel_vendora_ecommerce', caseStudy: '' },
+      links: { demo: 'https://vendora-production-794f66fa.up.railway.app', repo: 'https://github.com/Mahmoud-Elhadad/Laravel_vendora_ecommerce', caseStudy: '' },
       sample: false,
     },
     {
