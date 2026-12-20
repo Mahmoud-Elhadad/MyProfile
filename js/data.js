@@ -3,20 +3,20 @@
 window.PORTFOLIO = {
   site: {
     heroIntro:
-      'Backend developer focused on PHP and Laravel. I build e-commerce platforms, including a multi-vendor ' +
-      'marketplace with role-based access, event-driven email and query caching. Final-year IT student looking for a junior backend role.',
+      'Backend developer building web applications with PHP and Laravel. I work on the parts behind the scenes: ' +
+      'authentication and permissions, database work, background jobs, caching and performance. Final-year IT student looking for a junior backend role.',
     aboutSummary: 'Laravel and PHP, with a focus on authorization, clean queries and performance.',
     aboutBio: [
       "I'm Mahmoud, a backend developer from Zagazig, Egypt, working mainly with PHP and Laravel. " +
         'I care about the parts of a web app that visitors never see: who is allowed to do what, how the data is queried, ' +
         'and what happens in the background after an action.',
-      'Most of my projects are e-commerce platforms, from procedural PHP to Laravel 12: multi-guard authentication, ' +
+      'My projects run from procedural PHP to Laravel 12: multi-guard authentication, ' +
         'Gates and Policies, event-driven emails, queue-ready Mailables and query caching. I try to measure what I optimize, ' +
         'for example cutting the Vendora homepage from 16 queries to 6.',
       'I am a final-year Information Technology student at Zagazig University (GPA 3.67 / 4.0) and completed Laravel and web ' +
         'development training at Bravo Programming Company in 2025. I am looking for a junior backend role.',
     ],
-    projectsSummary: 'E-commerce platforms I built with Laravel and PHP, plus a couple of front-end sites. Open any card for the details.',
+    projectsSummary: 'Web applications I built with Laravel and PHP, plus a couple of front-end sites. Open any card for the details.',
     contactSummary: 'Looking for a junior backend role? Send me a message, or reach me directly by email or phone.',
     footerTagline: 'Backend Developer (PHP / Laravel) based in Zagazig, Egypt.',
     markSamplesAsPlaceholders: false,
@@ -39,7 +39,7 @@ window.PORTFOLIO = {
       { kind: 'facebook', label: 'Facebook', url: 'https://www.facebook.com/mahmoud.elhadad.18919/' },
     ],
     focus: [
-      'Laravel & PHP 8 e-commerce platforms',
+      'Laravel & PHP 8 web applications',
       'Multi-guard authentication, Gates & Policies',
       'Events, Listeners, queues & notifications',
       'Query caching & N+1 avoidance',
